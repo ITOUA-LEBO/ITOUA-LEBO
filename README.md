@@ -1,42 +1,118 @@
-# 👋 Hello, I'm Lebo – aka **The Data Master**
-🎯 **Data Analyst spécialisé SaaS B2B**  
-Je conçois des analyses claires et visuelles pour aider les produits à optimiser leurs parcours utilisateurs, comprendre leurs clients et prendre de meilleures décisions.
+<div align="center">
+
+# Nathan ITOUA LEBO
+
+### Student Engineer • SaaS Builder • Entrepreneur
+
+*"Building products that solve real-world problems."*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/the-data-master/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)](https://github.com/ITOUA-LEBO)
+
+</div>
 
 ---
 
-## 🚀 Compétences clés
+## 🚀 About Me
 
-- **Analyse exploratoire** : Python (pandas, seaborn), SQL
-- **Visualisation de données** : Power BI, Metabase
-- **Cas métiers SaaS** : churn, funnel, segmentation, LTV
-- **Dashboarding** : KPI produit & marketing, rétention, taux de conversion
-- **Communication Data** : synthèse visuelle & rapports clairs
+I'm a student entrepreneur at **EFREI Paris** passionate about building software products, SaaS platforms and innovative digital solutions.
 
----
+My goal is not only to learn software engineering but to create products capable of helping thousands of users solve real problems.
 
-## 📁 Projets récents
+### Current Interests
 
-- 📉 **Churn Analytics** – détection des utilisateurs à risque + visualisation dans Power BI
-- 📈 **Funnel SaaS** – analyse des étapes clés de conversion (signup → activation)
-- 💡 **Segmentation client LTV** – par cohorte, fréquence et valeur
-
-> 💼 Tous mes projets sont consultables ici → [Notion Portfolio](https://emerald-whimsey-73a.notion.site/The-Data-Master-2241e39968b88053932dfa047567e753)
+* 🧠 Artificial Intelligence
+* 📚 Educational Technology
+* 🚀 SaaS Development
+* 📈 Productivity Systems
+* ⚙️ Software Engineering
 
 ---
 
-## 🧰 Tech Stack
+## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,mysql" />
+</p>
+
+### Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+</p>
 
 ---
 
-## 📫 Me contacter
+## 🚧 Currently Building
 
-- 🔗 [LinkedIn](https://www.linkedin.com/in/lebo-rohi-nathan-itoua-lebo-8431b0255)  
-- 🌐 [Portfolio Notion](https://emerald-whimsey-73a.notion.site/The-Data-Master-2241e39968b88053932dfa047567e753)   
-- ✉️ nathan@thedatamaster.eu
+### 🧠 SWY OS
 
+An educational platform designed to improve learning efficiency and long-term knowledge retention.
+
+**Mission:** Help students learn smarter, remember more, and succeed academically.
+
+---
+
+### 📊 STACKED
+
+A habit-building application focused on discipline, accountability and personal growth.
+
+**Mission:** Turn consistency into a system through habit tracking and commitment mechanisms.
+
+---
+
+## 🎓 Education
+
+### EFREI Paris
+
+Engineering Preparatory Program
+
+### IBM Professional Certificate
+
+* Data Analysis with Python
+* SQL & Databases
+* Data Visualization
+* Data Analytics
+
+---
+
+## 📈 Vision
+
+I believe software should solve meaningful problems.
+
+My long-term ambition is to build technology products combining:
+
+* Artificial Intelligence
+* Education
+* Productivity
+* Automation
+
+with the objective of creating scalable solutions that positively impact people's lives.
+
+---
+
+## 📊 GitHub Stats
+
+![Nathan's GitHub stats](https://github-readme-stats.vercel.app/api?username=ITOUA-LEBO\&show_icons=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ITOUA-LEBO\&layout=compact)
+
+---
+
+## 📫 Connect With Me
+
+📧 **Email:** [lebo.itoua-lebo@efrei.net](mailto:lebo.itoua-lebo@efrei.net)
+
+🔗 **LinkedIn:** https://www.linkedin.com/in/the-data-master/
+
+💻 **GitHub:** https://github.com/ITOUA-LEBO
+
+---
+
+<div align="center">
+
+### Building. Learning. Shipping.
+
+</div>
