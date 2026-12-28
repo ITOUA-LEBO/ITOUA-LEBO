@@ -6,6 +6,7 @@
 
 *"Building products that solve real-world problems."*
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-white?style=for-the-badge)](https://itoua-lebo.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/the-data-master/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)](https://github.com/ITOUA-LEBO)
 
@@ -104,6 +105,8 @@ with the objective of creating scalable solutions that positively impact people'
 ## 📫 Connect With Me
 
 📧 **Email:** [lebo.itoua-lebo@efrei.net](mailto:lebo.itoua-lebo@efrei.net)
+
+🌐 **Portfolio:** [Nathan Itoua Lebo](https://itoua-lebo.vercel.app/)
 
 🔗 **LinkedIn:** https://www.linkedin.com/in/the-data-master/
 
